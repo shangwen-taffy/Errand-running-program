@@ -1,0 +1,150 @@
+// 文档教程: https://uniapp.dcloud.net.cn/uniCloud/schema
+{
+	"bsonType": "object",
+	"required": ["type", "userId", "userName", "studentId", "price", "status", "orderNo"],
+	"permission": {
+		"read": false,
+		"create": false,
+		"update": false,
+		"delete": false
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"orderNo": {
+			"bsonType": "string",
+			"description": "订单号",
+			"default": ""
+		},
+		"type": {
+			"bsonType": "string",
+			"description": "订单类型：express（取快递）、food（拿外卖）、queue（帮排队）、buy（帮买）"
+		},
+		"userId": {
+			"bsonType": "string",
+			"description": "用户ID"
+		},
+		"userName": {
+			"bsonType": "string",
+			"description": "用户昵称"
+		},
+		"studentId": {
+			"bsonType": "string",
+			"description": "用户学号"
+		},
+		"riderName": {
+			"bsonType": "string",
+			"description": "骑手昵称",
+			"default": ""
+		},
+		"riderStudentId": {
+			"bsonType": "string",
+			"description": "骑手学号",
+			"default": ""
+		},
+		"riderId": {
+			"bsonType": "string",
+			"description": "骑手ID",
+			"default": ""
+		},
+		"price": {
+			"bsonType": "number",
+			"description": "预期出价"
+		},
+		"status": {
+			"bsonType": "string",
+			"description": "订单状态：pending（订单已发布）、accepted（骑手已接单）、delivered（骑手已送达）、completed（用户已收货）、paid（用户已付款）、cancelled（已取消）",
+			"default": "pending"
+		},
+		"createdAt": {
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"default": {"$date": {"$numberLong": "1620000000000"}}
+		},
+		"expressInfo": {
+			"bsonType": "object",
+			"description": "快递信息",
+			"properties": {
+				"trackingNumber": {
+					"bsonType": "string",
+					"description": "快递单号"
+				},
+				"company": {
+					"bsonType": "string",
+					"description": "快递公司"
+				},
+				"pickupLocation": {
+					"bsonType": "string",
+					"description": "取件地点"
+				},
+				"deliveryLocation": {
+					"bsonType": "string",
+					"description": "送达地点"
+				}
+			}
+		},
+		"foodInfo": {
+			"bsonType": "object",
+			"description": "外卖信息",
+			"properties": {
+				"platform": {
+					"bsonType": "string",
+					"description": "外卖平台"
+				},
+				"pickupLocation": {
+					"bsonType": "string",
+					"description": "取餐地点"
+				},
+				"deliveryLocation": {
+					"bsonType": "string",
+					"description": "送达地点"
+				}
+			}
+		},
+		"queueInfo": {
+			"bsonType": "object",
+			"description": "排队信息",
+			"properties": {
+				"queueType": {
+					"bsonType": "string",
+					"description": "排队类型"
+				},
+				"queueLocation": {
+					"bsonType": "string",
+					"description": "排队地点"
+				},
+				"queueTime": {
+					"bsonType": "string",
+					"description": "排队时间"
+				}
+			}
+		},
+		"buyInfo": {
+			"bsonType": "object",
+			"description": "帮买信息",
+			"properties": {
+				"buyLocation": {
+					"bsonType": "string",
+					"description": "购买地点"
+				},
+				"itemDescription": {
+					"bsonType": "string",
+					"description": "物品描述"
+				},
+				"budget": {
+					"bsonType": "number",
+					"description": "预算金额"
+				},
+				"deliveryLocation": {
+					"bsonType": "string",
+					"description": "送达地点"
+				}
+			}
+		},
+		"remarks": {
+			"bsonType": "string",
+			"description": "备注信息"
+		}
+	}
+}

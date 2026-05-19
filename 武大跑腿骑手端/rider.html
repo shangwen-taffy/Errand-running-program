@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-background": "#191c1d",
+                        "primary-container": "#005f66",
+                        "inverse-on-surface": "#eff1f2",
+                        "on-primary-container": "#8fd6de",
+                        "inverse-primary": "#8bd2da",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary-container": "#52666a",
+                        "on-primary-fixed-variant": "#004f55",
+                        "on-surface": "#191c1d",
+                        "secondary": "#4e6266",
+                        "on-surface-variant": "#3f484a",
+                        "primary-fixed": "#a6eff6",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#7d4822",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#eceeef",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#6c3a15",
+                        "tertiary": "#61320d",
+                        "surface-container-low": "#f2f4f5",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-fixed-dim": "#ffb688",
+                        "tertiary-fixed": "#ffdbc7",
+                        "surface-container-high": "#e6e8e9",
+                        "on-primary-fixed": "#002022",
+                        "on-secondary-fixed": "#0a1e22",
+                        "outline-variant": "#bec8c9",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#311300",
+                        "surface-dim": "#d8dadb",
+                        "surface-tint": "#15686f",
+                        "outline": "#6f797a",
+                        "surface": "#f8fafb",
+                        "on-tertiary-container": "#ffbc91",
+                        "background": "#f8fafb",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#8bd2da",
+                        "on-secondary-fixed-variant": "#364a4e",
+                        "surface-variant": "#e1e3e4",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#b5cacf",
+                        "surface-bright": "#f8fafb",
+                        "primary": "#00464b",
+                        "secondary-fixed": "#d1e6eb",
+                        "secondary-container": "#cee4e8"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .font-headline { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar Shell Mapping -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-all duration-300">
+<div class="flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="relative w-10 h-10 rounded-full overflow-hidden border-2 border-primary/10">
+<img alt="Rider Profile" class="w-full h-full object-cover" data-alt="close-up portrait of a professional young man with a friendly expression in a modern academic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDei4PjiJsyEB_ULc9jmXtNhYgGC6kxB3tEICe7qJA9JVzFWcn42u4SGKsoPgfWMtNdNkfT1dhPjrWjO0r4JMB6C_cULM4bE_Les93Ob4x_0uqNDk7s6O3JUGsmPNLaqUm0BMAJrgXLWIsMvTWt6Ps1X1wDIhYbKeQGR2Lq2sDrdwcW8rHRDPGIgnQVcxVeMrM2ujqyj3ShOjyDd9IpFp-2DHKfnPo1HyutrcLBAXIwob7ZFPqPBLWjtaUquSM-MaxlO2HOpAv3A4Ia"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></div>
+</div>
+<div>
+<h1 class="text-on-surface font-headline font-bold text-base leading-none">陈同学</h1>
+<div class="flex items-center text-[10px] text-primary font-medium mt-1">
+<span class="material-symbols-outlined text-[12px] mr-0.5">sensors</span>
+                        在线
+                    </div>
+</div>
+</div>
+<div class="bg-secondary-container px-4 py-1.5 rounded-full text-primary font-headline font-bold text-sm tracking-tight transition-all duration-300 active:scale-95">
+                ￥128.50
+            </div>
+</div>
+</header>
+<main class="pt-20 px-4 space-y-6">
+<!-- Stats Section: The "Scholarly Engine" Data Presentation -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-5 rounded-2xl transition-all duration-300">
+<p class="text-on-surface-variant text-[11px] font-medium mb-1">今日收益 (元)</p>
+<div class="flex items-baseline gap-1">
+<span class="text-primary font-headline font-extrabold text-3xl">86.40</span>
+<span class="text-primary/40 text-xs font-headline font-bold">+12%</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-5 rounded-2xl transition-all duration-300">
+<p class="text-on-surface-variant text-[11px] font-medium mb-1">今日完单</p>
+<div class="flex items-baseline gap-1">
+<span class="text-primary font-headline font-extrabold text-3xl">12</span>
+<span class="text-on-surface-variant/40 text-xs font-medium">单</span>
+</div>
+</div>
+</section>
+<!-- Filters: Tonal Depth instead of borders -->
+<nav class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<button class="whitespace-nowrap bg-primary text-on-primary px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300">全部订单</button>
+<button class="whitespace-nowrap bg-surface-container-low text-on-surface-variant px-5 py-2.5 rounded-full text-sm font-medium hover:bg-surface-container-high transition-all duration-300">距离最近</button>
+<button class="whitespace-nowrap bg-surface-container-low text-on-surface-variant px-5 py-2.5 rounded-full text-sm font-medium hover:bg-surface-container-high transition-all duration-300">高额赏金</button>
+<button class="whitespace-nowrap bg-surface-container-low text-on-surface-variant px-5 py-2.5 rounded-full text-sm font-medium hover:bg-surface-container-high transition-all duration-300">快递件</button>
+</nav>
+<!-- Order List: Asymmetric & Layered -->
+<div class="space-y-4">
+<!-- Order Card 1: Express -->
+<article class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="bg-tertiary-container text-tertiary-fixed px-2 py-0.5 rounded-md text-[10px] font-bold">中通快递</span>
+<span class="bg-primary/5 text-primary text-[10px] font-bold px-2 py-0.5 rounded-md">大件代取</span>
+</div>
+<div class="text-right">
+<span class="text-[10px] text-on-surface-variant block mb-0.5">预估收益</span>
+<span class="text-primary font-headline font-extrabold text-xl">￥12.5</span>
+</div>
+</div>
+<div class="space-y-4 relative">
+<!-- Vertical Connector Line (Subtle) -->
+<div class="absolute left-[9px] top-6 bottom-6 w-[1.5px] bg-outline-variant/30"></div>
+<div class="flex gap-4 relative z-10">
+<div class="w-[20px] h-[20px] rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<div>
+<h3 class="text-on-surface font-semibold text-[15px] leading-tight">西区菜鸟驿站</h3>
+<p class="text-on-surface-variant text-xs mt-1">取货距离 0.8km</p>
+</div>
+</div>
+<div class="flex gap-4 relative z-10">
+<div class="w-[20px] h-[20px] rounded-full bg-tertiary/10 flex items-center justify-center flex-shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+</div>
+<div>
+<h3 class="text-on-surface font-semibold text-[15px] leading-tight">12号宿舍楼</h3>
+<p class="text-on-surface-variant text-xs mt-1">送达距离 1.2km</p>
+</div>
+</div>
+</div>
+<div class="mt-4 text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+    30分钟内送达
+</div><div class="mt-6 flex items-center justify-between"><button class="flex-1 border border-primary text-primary px-4 py-2.5 rounded-full text-sm font-bold transition-all duration-300 active:scale-95">订单详情</button>
+<button class="flex-[1.5] bg-primary text-white px-4 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-primary/20 transition-all duration-300 active:scale-95 ml-3">
+    立即抢单
+</button></div>
+</article>
+<!-- Order Card 2: Food & Beverage -->
+<article class="bg-surface-container-lowest rounded-2xl p-5 shadow-sm relative overflow-hidden group">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-2 py-0.5 rounded-md text-[10px] font-bold">霸王茶姬</span>
+<span class="bg-primary/5 text-primary text-[10px] font-bold px-2 py-0.5 rounded-md">帮我买 · 2杯</span>
+</div>
+<div class="text-right">
+<span class="text-[10px] text-on-surface-variant block mb-0.5">预估收益</span>
+<span class="text-primary font-headline font-extrabold text-xl">￥8.0</span>
+</div>
+</div>
+<div class="space-y-4 relative">
+<div class="absolute left-[9px] top-6 bottom-6 w-[1.5px] bg-outline-variant/30"></div>
+<div class="flex gap-4 relative z-10">
+<div class="w-[20px] h-[20px] rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</div>
+<div>
+<h3 class="text-on-surface font-semibold text-[15px] leading-tight">北门商业街</h3>
+<p class="text-on-surface-variant text-xs mt-1">取货距离 1.5km</p>
+</div>
+</div>
+<div class="flex gap-4 relative z-10">
+<div class="w-[20px] h-[20px] rounded-full bg-tertiary/10 flex items-center justify-center flex-shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+</div>
+<div>
+<h3 class="text-on-surface font-semibold text-[15px] leading-tight">图书馆二楼自习区</h3>
+<p class="text-on-surface-variant text-xs mt-1">送达距离 0.4km</p>
+</div>
+</div>
+</div>
+<div class="mt-4 text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">local_fire_department</span>
+    准时宝已购
+</div><div class="mt-6 flex items-center justify-between"><button class="flex-1 border border-primary text-primary px-4 py-2.5 rounded-full text-sm font-bold transition-all duration-300 active:scale-95">订单详情</button>
+<button class="flex-[1.5] bg-primary text-white px-4 py-2.5 rounded-full text-sm font-bold shadow-lg shadow-primary/20 transition-all duration-300 active:scale-95 ml-3">
+    立即抢单
+</button></div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar Mapping -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-3 bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl shadow-[0_-4px_24px_rgba(0,0,0,0.06)] rounded-t-[1.5rem]">
+<!-- 接单大厅 - Active -->
+<a class="flex flex-col items-center justify-center bg-[#cee4e8] dark:bg-[#00464b] text-[#00464b] dark:text-[#cee4e8] rounded-2xl px-5 py-1.5 transition-transform duration-200 ease-out active:scale-90" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="text-[11px] font-medium mt-0.5">接单大厅</span>
+</a>
+<!-- 进行中 -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#005f66] transition-transform duration-200 ease-out active:scale-90" href="#">
+<span class="material-symbols-outlined text-[24px]">pending_actions</span>
+<span class="text-[11px] font-medium mt-0.5">进行中</span>
+</a>
+<!-- 消息 -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#005f66] transition-transform duration-200 ease-out active:scale-90" href="#">
+<span class="material-symbols-outlined text-[24px]">chat_bubble</span>
+<span class="text-[11px] font-medium mt-0.5">消息</span>
+</a>
+<!-- 我的 -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#005f66] transition-transform duration-200 ease-out active:scale-90" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[11px] font-medium mt-0.5">我的</span>
+</a>
+</nav>
+<!-- Floating Map Preview Button (Optional Enhancement) -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-white shadow-xl rounded-full flex items-center justify-center text-primary transition-all duration-300 active:scale-90 z-40">
+<span class="material-symbols-outlined text-2xl">map</span>
+</button>
+</body></html>
